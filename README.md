@@ -28,6 +28,11 @@ Open `index.html` and edit the top of the `<script>`:
  
 ## Resources tab (manual, SDS sheets, links)
 Edit the `RESOURCES` list in `index.html`. Upload your PDFs to a `files/` folder in the repo (SDS sheets in `files/sds/`) and make the `url` match the file name, for example `files/sds/cutting-fluid.pdf`. Web links just start with `https://`. If a local file is missing, the site shows a red note under it.
+
+## License
+The website code and training text are under the MIT License (see LICENSE).
+Third-party materials, including Safety Data Sheets in files/, belong to their
+owners and are not covered by this license.
  
 ## Credits
 Made by Merrill Robotics 5982, with help from Claude (Anthropic) and Gemini (Google).
