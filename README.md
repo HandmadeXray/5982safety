@@ -1,16 +1,22 @@
-# 5982 FRC Safety Training
-
-This was made with the intent of giving other teams the starting basics for FRC.
-This is also a static website that can teach students shop rules and tool use, quizzes them, and tracks mentor sign-offs. No build step, no dependencies.
+# FRC Shop Safety Training
  
-## Host it on GitHub Pages (if you copy)
-1. Create a new GitHub repo and upload `index.html` and `README.md`.
-2. Go to **Settings > Pages**, set Source to **Deploy from a branch**, choose `main` and `/ (root)`, and save.
-3. Your site will be live at `https://<username>.github.io/<repo>/` in a minute or two.
+Built by Merrill Robotics 5982 to give other FRC teams a starting point, and you are welcome to use it.
  
-## Make it Yours
+It is a static website that teaches students shop rules and tool use, quizzes them, and can track mentor sign-offs. No build step, nothing to install.
+ 
+## Set it up for your team
+1. Fork this repo, or download it and create a new GitHub repo with `index.html`, `README.md` and the `files/` folder.
+2. Change the team name and welcome text (see below).
+3. Replace our documents in `files/` with your own, and update the `RESOURCES` list to match.
+4. Go to **Settings > Pages**, set Source to **Deploy from a branch**, choose `main` and `/ (root)`, and save.
+5. Your site will be live at `https://<username>.github.io/<repo>/` in a minute or two.
+ 
+The included documents reflect our shop and Michigan events. Check them against your own school, sponsor and event rules before using them.
+ 
+## Make it yours
 Open `index.html` and edit the top of the `<script>`:
 - `CONFIG.team`: your team name.
+- `CONFIG.welcomeText`: the message on the Welcome page.
 - `CONFIG.passMark`: quiz pass percentage.
 - `CONFIG.requireMentor`: `false` by default (quiz only). Set to `true` to require a mentor sign-off and show the Mentor tab.
 - `MODULES`: add, remove, or edit tools, rules, and quiz questions.
@@ -22,4 +28,7 @@ Open `index.html` and edit the top of the `<script>`:
  
 ## Resources tab (manual, SDS sheets, links)
 Edit the `RESOURCES` list in `index.html`. Upload your PDFs to a `files/` folder in the repo (SDS sheets in `files/sds/`) and make the `url` match the file name, for example `files/sds/cutting-fluid.pdf`. Web links just start with `https://`. If a local file is missing, the site shows a red note under it.
+ 
+## Credits
+Made by Merrill Robotics 5982, with help from Claude (Anthropic) and Gemini (Google).
  
