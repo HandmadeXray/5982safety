@@ -133,16 +133,23 @@ const MODULES = [
    {q:"Before wiring on the robot you should:",o:["Leave the battery in","Disconnect the battery","Turn on the main breaker","Ask a friend to hold the wires"],a:1,w:"A shorted battery can burn wires and people."},
    {q:"After soldering you should:",o:["Wash your hands","Eat lunch","Touch your eyes","Nothing"],a:0,w:"Solder and flux can carry contaminants such as lead."}]},
  {id:"robot",name:"Robot, battery & pneumatics",blurb:"Keeping people safe around a powered robot.",
-  dos:["Put the robot on blocks with wheels off the ground when working on it","Announce \"Robot on!\" before enabling and keep hands clear","Keep a designated person at the e-stop or disable when testing","Secure batteries in their holders; use proper connectors","Release stored air before disconnecting pneumatic lines","Wear safety glasses around pneumatics and springs"],
+  dos:["Before repairs, open the main breaker and unplug the battery","Put the robot on blocks with wheels off the ground when working on it","Announce \"Robot on!\" before enabling and keep hands clear","Keep a designated person at the e-stop or disable when testing","Secure batteries in their holders; use proper connectors","Release stored air before disconnecting pneumatic lines","Wear safety glasses around pneumatics and springs"],
   donts:["Never reach into mechanisms while the robot is enabled","Never short battery terminals or carry a battery by the wires","Never use a damaged or swollen battery: tell a mentor","Never test with people in the robot's path"],
   quiz:[
-   {q:"Before working on the robot's drivetrain you should:",o:["Leave it enabled","Block it up and disable it","Ask someone to stand back","Wear gloves"],a:1,w:"Disabled and blocked up means it cannot drive off or run."},
+   {q:"Before working on the robot's drivetrain you should:",o:["Leave it enabled","Open the main breaker, unplug the battery and block it up","Ask someone to stand back","Wear gloves"],a:1,w:"With no power it cannot run, and blocks keep it from rolling."},
    {q:"Before disconnecting a pneumatic line, you:",o:["Pull it off quickly","Release stored air first","Squeeze it shut","Cut it"],a:1,w:"Stored pressure can whip a line or spray debris."},
    {q:"You find a swollen or damaged battery. You:",o:["Charge it anyway","Stop using it and tell a mentor","Squeeze it","Put it back"],a:1,w:"Damaged batteries can overheat or start fires."},
-   {q:"Before enabling the robot you:",o:["Say nothing","Announce it and check that everyone is clear","Enable it with hands inside","Hide behind it"],a:1,w:"Everyone near the robot must know when it can move."}]}
+   {q:"Before enabling the robot you:",o:["Say nothing","Announce it and check that everyone is clear","Enable it with hands inside","Hide behind it"],a:1,w:"Everyone near the robot must know when it can move."}]},
+ {id:"lift",name:"Lifting & transport",blurb:"Moving the robot between the shop, pit and field.",
+  dos:["Disable or power off the robot and secure loose parts before moving it","Use at least two people and pick one to call the lift","Lift with your legs, keep your back straight and hold the robot close","Use a cart, and have someone lead it to watch for people","Chock or lock the cart wheels so it cannot roll"],
+  donts:["Never twist your body while lifting: turn with your feet","Never run with the cart","Never climb over the field railing: use the gate","Never lift while someone is still working on the robot"],
+  quiz:[
+   {q:"Before lifting the robot you should:",o:["Grab it and go","Agree on who calls the lift and which way you are going","Enable it","Remove your safety glasses"],a:1,w:"Everyone needs to move at the same time in the same direction."},
+   {q:"How should you lift?",o:["With your back bent","While twisting toward the cart","With your legs, back straight","With one hand"],a:2,w:"Your legs are stronger and this protects your back."},
+   {q:"While moving the cart through a crowd you:",o:["Run to save time","Have someone lead and go slowly","Push without looking","Leave it in the aisle"],a:1,w:"A lead person can warn others and clear the path."}]}
 ];
 
-const ICONS={ppe:"\u{1F97D}",hand:"\u{1F527}",drill:"\u{1F529}",band:"\u{1FA9A}",power:"\u{1F50C}",solder:"\u26A1",robot:"\u{1F916}"};
+const ICONS={lift:"\u{1F6D2}",ppe:"\u{1F97D}",hand:"\u{1F527}",drill:"\u{1F529}",band:"\u{1FA9A}",power:"\u{1F50C}",solder:"\u26A1",robot:"\u{1F916}"};
 /* Resources tab. Put PDFs in the repo's files/ folder (for example files/safety-binder.pdf)
    and add a line below. Web links start with https://. Group names are free-form. */
 const RESOURCES=[
